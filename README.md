@@ -8,3 +8,11 @@ Public issue tracker and support for WritersProof (macOS).
 - **Website:** https://writerslogic.com
 
 When reporting a bug, please include your **WritersProof version** (Settings → About), your **macOS version**, and clear **steps to reproduce**.
+
+## Contributing
+
+[See the contribution guidelines.](CONTRIBUTING.md)
+
+## Security
+
+[Report vulnerabilities through the security policy.](SECURITY.md)
